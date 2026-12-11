@@ -1,5 +1,6 @@
 
   | --- | --- | --- |
+  |2026/12/18|ポスター **(upcoming)**|[2026年度応用数学合同研究集会](https://www.mathsoc.jp/section/appliedmath/CAM/2026/program_poster1130.pdf)「データ同化の数学解析と典型的な誤差評価」, 龍谷大学瀬田キャンパス, 2026/12/17-19.|
   |2026/12/12|口頭<br><span class="presentation-invited">招待</span> **(upcoming)**|[2026年度数値解析研究会](https://sites.google.com/view/2026-numerical-analysis/), "トポロジー最適化とその周辺について", 名古屋大学.|
   |2026/02/02|口頭<br><span class="presentation-invited">招待</span>|[Data Assimilation Seminar](https://www.data-assimilation.riken.jp/en/events/da_seminar/index.html), "Quantifying the minimum ensemble size for asymptotic accuracy of the ensemble Kalman filter using the degrees of instability", RIKEN RCCS.|
   |2025/12/20|口頭<br><span class="presentation-invited">招待</span>|[2025年度応用数学合同研究集会](https://www.mathsoc.jp/section/appliedmath/CAM/2025/), 「アンサンブルカルマンフィルタの非モンテカルロ的な解析について」, 龍谷大学, 2025/12/18-20.|
