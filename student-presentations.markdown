@@ -32,15 +32,12 @@ Selected conference and workshop presentations given by students and co-authored
 | 2026/3/12 | ポスター | **牛苧武士**，曽我部知広，竹田航太，張紹良, 「一般化固有値問題に対するLOBPCG法の前処理の性能比較」, [日本応用数理学会 若手の会 第11回学生研究発表会](https://jsiam.org/eguide01/8898/), 東京大学本郷キャンパス（東京）. |
 | 2026/3/12 | ポスター | **後藤友佑**，竹田航太，曽我部知広，張紹良, 「非線形力学系におけるカオス性の数値的評価ーLorenz-63モデルと二重振り子の比較を通してー」, [日本応用数理学会 若手の会 第11回学生研究発表会](https://jsiam.org/eguide01/8898/), 東京大学本郷キャンパス（東京）. |
 
-[第11回学生研究発表会の発表者・著者リスト（PDF）](http://wakate.jsiam.org/wp-content/uploads/2026/03/%E7%AC%AC11%E5%9B%9E%E5%AD%A6%E7%94%9F%E7%A0%94%E7%A9%B6%E7%99%BA%E8%A1%A8%E4%BC%9A_%E7%99%BA%E8%A1%A8%E8%80%85%E3%83%AA%E3%82%B9%E3%83%88_Web%E5%85%AC%E9%96%8B%E7%94%A8.pdf)
-
 ## 2025
 
 | 日付 | 形式 | 発表 |
 | --- | --- | --- |
 | 2025/12/22 | ポスター | **Tianyuan Zhao**, K. Takeda, T. Sogabe, S.-L. Zhang, 「Data Assimilation of Lorenz96 Model with Various Forcing Parameters」, [RIKEN–Nagoya University (Zhang–Sogabe Lab) Joint Workshop on Prediction Science](https://prediction.riken.jp/events/riken-nagaya_univ_joint_workshop_2025/index.html), 名古屋大学東山キャンパス（名古屋）. |
 
-[著者情報（名古屋大学研究者総覧）](https://profs.provost.nagoya-u.ac.jp/html/100001847_ja.html) · [2025年合同研究会の発表記録](https://na.nuap.nagoya-u.ac.jp/post/achievement_20251222/)
 {% endcapture %}
 {% capture dated_row %}
 | 20{% endcapture %}
