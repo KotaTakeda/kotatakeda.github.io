@@ -90,6 +90,9 @@ title: About me
 
 
 ## 発表
+
+[学生の研究発表]({{ '/student-presentations/' | relative_url }})
+
 ### 国内
 {% include_relative profiles/presentations_domestic.md %}
 
