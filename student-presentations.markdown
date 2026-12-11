@@ -12,6 +12,7 @@ Selected conference and workshop presentations given by students and co-authored
 
 太字は登壇者です。 / Presenters are shown in bold.
 
+{% capture presentation_tables %}
 ## 2026
 
 | 日付 | 形式 | 発表 |
@@ -40,3 +41,9 @@ Selected conference and workshop presentations given by students and co-authored
 | 2025/12/22 | ポスター | **Tianyuan Zhao**, K. Takeda, T. Sogabe, S.-L. Zhang, 「Data Assimilation of Lorenz96 Model with Various Forcing Parameters」, [RIKEN–Nagoya University (Zhang–Sogabe Lab) Joint Workshop on Prediction Science](https://prediction.riken.jp/events/riken-nagaya_univ_joint_workshop_2025/index.html), 名古屋大学東山キャンパス（名古屋）. |
 
 [著者情報（名古屋大学研究者総覧）](https://profs.provost.nagoya-u.ac.jp/html/100001847_ja.html) · [2025年合同研究会の発表記録](https://na.nuap.nagoya-u.ac.jp/post/achievement_20251222/)
+{% endcapture %}
+{% capture dated_row %}
+| 20{% endcapture %}
+掲載件数：{{ presentation_tables | split: dated_row | size | minus: 1 }}件
+
+{{ presentation_tables }}
