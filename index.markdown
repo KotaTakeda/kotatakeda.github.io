@@ -91,8 +91,6 @@ title: About me
 
 ## 発表
 
-[学生の研究発表]({{ '/student-presentations/' | relative_url }})
-
 ### 国内
 {% capture presentations %}{% include_relative profiles/presentations_domestic.md %}{% endcapture %}
 {% include presentation-table.html table=presentations lang="ja" %}
@@ -100,6 +98,8 @@ title: About me
 ### 国際
 {% capture presentations %}{% include_relative profiles/presentations_international.md %}{% endcapture %}
 {% include presentation-table.html table=presentations lang="ja" %}
+
+[学生の研究発表]({{ '/student-presentations/' | relative_url }})
 
 <!-- TODO: contributorリスト -->
 
