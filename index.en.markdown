@@ -83,10 +83,10 @@ Uncertainty Quantification(UQ), mathematical fluid mechanics, Topological Flow D
 
 ## Presentations
 
-[Student Presentations]({{ '/student-presentations/' | relative_url }})
-
 {% capture presentations %}{% include_relative profiles/presentations_international.md %}{% endcapture %}
 {% include presentation-table.html table=presentations lang="en" %}
+
+[Student Presentations]({{ '/student-presentations/' | relative_url }})
 
 [in Japanese >>](/#発表)
 
