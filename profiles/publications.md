@@ -11,4 +11,6 @@
 ### Preprints
 
 |---|---|
+|2026 | **Error control technique of quadrature-based algorithms for von Neumann entropy** <br> M. Otsuka, T. Sogabe, <u>K. Takeda</u>, and S.-L. Zhang, arXiv preprint, arXiv:2612.26004. <br> <span class="publication-links"><a class="publication-link" href="https://arxiv.org/abs/2612.26004" aria-label="Error control technique of quadrature-based algorithms for von Neumann entropy — arXiv">arXiv</a></span>|
 |2026 | **A Second-Order Asymptotic Expansion for Nonlinear Filtering in the Lorenz--63 System** <br> M. Kurisaki and <u>K. Takeda</u>, arXiv preprint, arXiv:2610.12512. <br> <span class="publication-links"><a class="publication-link" href="https://arxiv.org/abs/2610.12512" aria-label="A Second-Order Asymptotic Expansion for Nonlinear Filtering in the Lorenz--63 System — arXiv">arXiv</a></span>|
+|2026 | **Error control technique of quadrature-based algorithms for the action of real powers of a Hermitian positive-definite matrix** <br> M. Otsuka, F. Tatsuoka, T. Sogabe, <u>K. Takeda</u>, and S.-L. Zhang, arXiv preprint, arXiv:2604.03923. <br> <span class="publication-links"><a class="publication-link" href="https://arxiv.org/abs/2604.03923" aria-label="Error control technique of quadrature-based algorithms for the action of real powers of a Hermitian positive-definite matrix — arXiv">arXiv</a></span>|
