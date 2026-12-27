@@ -52,10 +52,12 @@ body {
 .site-header {
   border-bottom: 1px solid var(--cmd-border);
   background: transparent;
+  font-family: $base-font-family;
 }
 
-.site-header.about-me {
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+// Match the site name (header, sidebar and footer) to the body typography.
+.site-logo {
+  font-family: $base-font-family !important;
 }
 
 .site-title {
