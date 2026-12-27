@@ -51,7 +51,7 @@ body {
 
 .site-header {
   border-bottom: 1px solid var(--cmd-border);
-  background: var(--cmd-navy);
+  background: transparent;
 }
 
 .site-header.about-me {
@@ -439,7 +439,9 @@ mjx-container,
 
 /* Navy and mustard palette: keep light reading surfaces and reserve gold for accents. */
 .site-header .site-header-content {
-  background: var(--cmd-navy);
+  background: rgba(251, 250, 247, 0.86);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
   opacity: 1;
   box-sizing: border-box;
 }
@@ -452,16 +454,16 @@ mjx-container,
 
 .site-header .site-title,
 .site-header .site-title:visited {
-  color: #fff !important;
+  color: var(--cmd-navy) !important;
 }
 
 .site-header .site-nav .page-link,
 .site-header .site-nav .page-link:visited {
-  color: #fff;
+  color: var(--cmd-navy);
 }
 
 .site-header .site-nav .page-link:hover {
-  color: var(--cmd-accent);
+  color: var(--cmd-link-hover);
 }
 
 .site-header .main-button::after {
@@ -495,7 +497,7 @@ a:focus-visible {
 }
 
 .site-header a:focus-visible {
-  outline-color: var(--cmd-accent);
+  outline-color: var(--cmd-link-hover);
 }
 
 .presentation-invited {
@@ -508,11 +510,11 @@ a:focus-visible {
 
 @media screen and (max-width: 600px) {
   .site-header .site-nav {
-    background: var(--cmd-navy);
-    border-color: var(--cmd-accent);
+    background: var(--cmd-bg);
+    border-color: var(--cmd-border);
   }
 
   .site-header .site-nav .menu-icon > svg {
-    fill: #fff;
+    fill: var(--cmd-navy);
   }
 }
